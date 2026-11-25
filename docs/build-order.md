@@ -33,7 +33,7 @@ Build Core **through the flagship (DineLoop)**, not in the abstract. Every modul
 
 - Bookings/slots engine and token queue (needed by TurfTime, GlowDesk, CareQueue, RepVault)
 - Recurring billing with UPI Autopay (RepVault, NestKeep, ClassNest)
-- Launch the second vertical chosen in [portfolio/STRATEGY.md](../../portfolio/STRATEGY.md)
+- Launch the second vertical chosen in [portfolio/STRATEGY.md](https://github.com/craftLayer-studio/craftlayer-products/blob/main/portfolio/STRATEGY.md)
 
 ## Phase 4: continuous
 

@@ -72,3 +72,9 @@ Sources (accessed 2026-11-24): [Meta pricing docs](https://developers.facebook.c
 - [docs/architecture.md](docs/architecture.md): tenancy, data model, vertical layer pattern
 - [docs/compliance.md](docs/compliance.md): DPDP Act 2023 / Rules 2025, WhatsApp policy, GST, payments
 - [docs/build-order.md](docs/build-order.md): which modules to build first and why
+
+## Licence
+
+Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Personal, educational, research and non-profit use is free. **Any commercial use requires a paid licence or written permission from CraftLayer Studio.** See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+
+Part of the [CraftLayer Products](https://github.com/craftLayer-studio/craftlayer-products) portfolio.
