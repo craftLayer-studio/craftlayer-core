@@ -78,3 +78,9 @@ Sources (accessed 2026-11-24): [Meta pricing docs](https://developers.facebook.c
 Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Personal, educational, research and non-profit use is free. **Any commercial use requires a paid licence or written permission from CraftLayer Studio.** See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 
 Part of the [CraftLayer Products](https://github.com/craftLayer-studio/craftlayer-products) portfolio.
+
+## Links
+
+- Website: https://craftlayer.store
+- Products: `https://<product>.craftlayer.store`, for example https://dineloop.craftlayer.store
+- Contact: hello@craftlayer.store
